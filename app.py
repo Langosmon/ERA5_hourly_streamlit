@@ -73,7 +73,7 @@ mask_mode = st.sidebar.radio(
 
 # ─── data loading ────────────────────────────────────────────────────────────
 def rda_url(dom: str, code: str, var: str, date: datetime.date) -> str:
-    base = "https://thredds.rda.ucar.edu/thredds/dodsC/files/g/d633000/"
+    base = "https://tds.gdex.ucar.edu/thredds/dodsC/files/d633000/"
     year, month, day = date.year, date.month, date.day
     if dom == "sfc":
         _, last_day = calendar.monthrange(year, month)
